@@ -1,0 +1,183 @@
+event_id,port_id,event_date,event_type,impact_hours,description
+1,1,2025-06-09,storm,29.4,Storm at Port of Singapore
+2,1,2025-07-20,storm,36.2,Storm at Port of Singapore
+3,2,2024-11-08,strike,30.8,Strike at Port of Shanghai
+4,2,2024-11-17,storm,19.5,Storm at Port of Shanghai
+5,3,2024-03-03,strike,69.4,Strike at Port of Rotterdam
+6,3,2024-04-09,equipment_breakdown,21.6,Equipment Breakdown at Port of Rotterdam
+7,4,2024-10-08,equipment_breakdown,20.0,Equipment Breakdown at Port of Antwerp
+8,4,2024-03-06,government_inspection,22.4,Government Inspection at Port of Antwerp
+9,5,2024-09-20,strike,80.7,Strike at Port of Los Angeles
+10,5,2024-10-19,storm,21.0,Storm at Port of Los Angeles
+11,5,2024-05-30,cyber_incident,20.0,Cyber Incident at Port of Los Angeles
+12,6,2024-01-17,equipment_breakdown,20.7,Equipment Breakdown at Port of Hamburg
+13,6,2025-10-04,equipment_breakdown,5.8,Equipment Breakdown at Port of Hamburg
+14,6,2024-01-26,government_inspection,33.4,Government Inspection at Port of Hamburg
+15,7,2025-05-21,cyber_incident,38.4,Cyber Incident at Port of Dubai (Jebel Ali)
+16,7,2025-08-07,equipment_breakdown,6.4,Equipment Breakdown at Port of Dubai (Jebel Ali)
+17,7,2025-07-17,cyber_incident,8.0,Cyber Incident at Port of Dubai (Jebel Ali)
+18,7,2025-09-20,equipment_breakdown,22.8,Equipment Breakdown at Port of Dubai (Jebel Ali)
+19,8,2025-04-05,strike,58.1,Strike at Port of Busan
+20,8,2024-06-04,storm,23.6,Storm at Port of Busan
+21,9,2025-10-09,storm,54.0,Storm at Port of Hong Kong
+22,9,2024-04-14,strike,33.2,Strike at Port of Hong Kong
+23,10,2024-07-19,cyber_incident,13.7,Cyber Incident at Port of New York
+24,10,2024-10-09,strike,58.7,Strike at Port of New York
+25,10,2025-08-07,strike,76.5,Strike at Port of New York
+26,10,2024-06-05,strike,48.6,Strike at Port of New York
+27,10,2024-10-16,strike,48.3,Strike at Port of New York
+28,11,2024-05-08,cyber_incident,43.0,Cyber Incident at Port of Mumbai
+29,11,2025-03-19,government_inspection,25.1,Government Inspection at Port of Mumbai
+30,11,2025-05-05,cyber_incident,47.4,Cyber Incident at Port of Mumbai
+31,11,2025-02-16,storm,53.4,Storm at Port of Mumbai
+32,12,2024-06-07,government_inspection,8.7,Government Inspection at Port of Colombo
+33,12,2024-12-21,strike,92.1,Strike at Port of Colombo
+34,12,2024-06-10,government_inspection,19.8,Government Inspection at Port of Colombo
+35,12,2025-11-16,cyber_incident,40.2,Cyber Incident at Port of Colombo
+36,12,2025-01-24,cyber_incident,46.9,Cyber Incident at Port of Colombo
+37,12,2025-03-19,strike,61.0,Strike at Port of Colombo
+38,12,2024-10-31,government_inspection,30.8,Government Inspection at Port of Colombo
+39,12,2025-05-21,equipment_breakdown,8.4,Equipment Breakdown at Port of Colombo
+40,13,2024-11-22,government_inspection,17.1,Government Inspection at Port of Klang
+41,13,2025-12-02,strike,83.3,Strike at Port of Klang
+42,13,2024-10-09,strike,90.0,Strike at Port of Klang
+43,13,2025-09-13,equipment_breakdown,4.4,Equipment Breakdown at Port of Klang
+44,13,2024-04-21,government_inspection,24.0,Government Inspection at Port of Klang
+45,13,2025-06-01,government_inspection,30.5,Government Inspection at Port of Klang
+46,13,2024-07-02,strike,73.9,Strike at Port of Klang
+47,13,2024-05-17,storm,31.8,Storm at Port of Klang
+48,14,2025-12-08,cyber_incident,47.9,Cyber Incident at Port of Tanjung Pelepas
+49,14,2024-09-28,strike,85.8,Strike at Port of Tanjung Pelepas
+50,14,2025-05-11,cyber_incident,44.8,Cyber Incident at Port of Tanjung Pelepas
+51,14,2025-06-15,storm,53.1,Storm at Port of Tanjung Pelepas
+52,15,2024-02-05,strike,68.7,Strike at Port of Felixstowe
+53,15,2025-07-23,strike,40.5,Strike at Port of Felixstowe
+54,15,2024-11-28,storm,38.2,Storm at Port of Felixstowe
+55,15,2024-06-27,government_inspection,7.4,Government Inspection at Port of Felixstowe
+56,15,2025-07-11,government_inspection,27.8,Government Inspection at Port of Felixstowe
+57,16,2025-05-20,equipment_breakdown,6.1,Equipment Breakdown at Port of Barcelona
+58,16,2024-10-01,equipment_breakdown,5.4,Equipment Breakdown at Port of Barcelona
+59,16,2024-11-26,strike,77.5,Strike at Port of Barcelona
+60,16,2025-09-10,storm,16.0,Storm at Port of Barcelona
+61,16,2024-11-01,equipment_breakdown,5.0,Equipment Breakdown at Port of Barcelona
+62,16,2024-04-20,equipment_breakdown,13.2,Equipment Breakdown at Port of Barcelona
+63,16,2024-02-02,storm,26.0,Storm at Port of Barcelona
+64,16,2024-04-24,government_inspection,18.1,Government Inspection at Port of Barcelona
+65,17,2025-07-06,equipment_breakdown,8.4,Equipment Breakdown at Port of Valencia
+66,17,2025-11-07,government_inspection,25.9,Government Inspection at Port of Valencia
+67,17,2024-10-28,equipment_breakdown,8.8,Equipment Breakdown at Port of Valencia
+68,17,2025-08-30,cyber_incident,11.1,Cyber Incident at Port of Valencia
+69,18,2024-06-12,cyber_incident,19.0,Cyber Incident at Port of Houston
+70,18,2025-02-20,cyber_incident,8.2,Cyber Incident at Port of Houston
+71,18,2025-03-17,strike,49.6,Strike at Port of Houston
+72,18,2024-08-12,storm,61.5,Storm at Port of Houston
+73,18,2024-04-10,government_inspection,24.9,Government Inspection at Port of Houston
+74,19,2024-01-20,government_inspection,19.8,Government Inspection at Port of Santos
+75,19,2025-05-29,government_inspection,32.5,Government Inspection at Port of Santos
+76,19,2024-11-01,cyber_incident,33.5,Cyber Incident at Port of Santos
+77,19,2025-11-01,strike,42.5,Strike at Port of Santos
+78,19,2024-04-13,cyber_incident,45.8,Cyber Incident at Port of Santos
+79,19,2025-03-02,strike,95.8,Strike at Port of Santos
+80,19,2024-09-19,strike,73.9,Strike at Port of Santos
+81,19,2024-11-22,strike,76.3,Strike at Port of Santos
+82,20,2024-07-03,storm,34.1,Storm at Port of Khalifa
+83,20,2025-11-20,cyber_incident,30.2,Cyber Incident at Port of Khalifa
+84,20,2025-02-27,cyber_incident,9.2,Cyber Incident at Port of Khalifa
+85,20,2024-11-08,government_inspection,33.6,Government Inspection at Port of Khalifa
+86,20,2024-02-27,equipment_breakdown,14.2,Equipment Breakdown at Port of Khalifa
+87,20,2024-10-29,government_inspection,19.0,Government Inspection at Port of Khalifa
+88,20,2025-08-10,government_inspection,16.9,Government Inspection at Port of Khalifa
+89,20,2025-02-14,government_inspection,23.4,Government Inspection at Port of Khalifa
+90,21,2024-11-03,equipment_breakdown,6.4,Equipment Breakdown at Port of Karachi
+91,21,2024-01-05,equipment_breakdown,11.3,Equipment Breakdown at Port of Karachi
+92,21,2025-05-21,equipment_breakdown,5.5,Equipment Breakdown at Port of Karachi
+93,21,2025-12-05,equipment_breakdown,23.4,Equipment Breakdown at Port of Karachi
+94,21,2025-03-28,storm,53.5,Storm at Port of Karachi
+95,21,2025-10-30,government_inspection,33.9,Government Inspection at Port of Karachi
+96,21,2024-08-16,storm,69.5,Storm at Port of Karachi
+97,21,2025-07-07,storm,28.2,Storm at Port of Karachi
+98,21,2024-12-19,equipment_breakdown,23.4,Equipment Breakdown at Port of Karachi
+99,21,2024-05-02,cyber_incident,9.1,Cyber Incident at Port of Karachi
+100,21,2024-11-22,storm,22.8,Storm at Port of Karachi
+101,21,2025-08-14,storm,38.8,Storm at Port of Karachi
+102,21,2024-10-20,government_inspection,14.7,Government Inspection at Port of Karachi
+103,22,2024-05-12,cyber_incident,42.3,Cyber Incident at Port of Chittagong
+104,22,2025-01-16,government_inspection,35.6,Government Inspection at Port of Chittagong
+105,22,2024-11-17,government_inspection,32.0,Government Inspection at Port of Chittagong
+106,22,2024-11-22,government_inspection,34.3,Government Inspection at Port of Chittagong
+107,22,2024-04-09,storm,69.2,Storm at Port of Chittagong
+108,22,2025-08-19,storm,63.6,Storm at Port of Chittagong
+109,23,2024-07-20,cyber_incident,11.4,Cyber Incident at Port of Lagos
+110,23,2025-03-16,storm,31.0,Storm at Port of Lagos
+111,23,2025-01-04,cyber_incident,35.3,Cyber Incident at Port of Lagos
+112,23,2025-10-21,cyber_incident,46.5,Cyber Incident at Port of Lagos
+113,23,2025-02-09,equipment_breakdown,4.2,Equipment Breakdown at Port of Lagos
+114,23,2024-09-18,strike,31.3,Strike at Port of Lagos
+115,23,2024-11-17,storm,56.4,Storm at Port of Lagos
+116,23,2025-02-09,storm,53.9,Storm at Port of Lagos
+117,23,2024-02-02,government_inspection,28.8,Government Inspection at Port of Lagos
+118,23,2024-10-20,government_inspection,18.1,Government Inspection at Port of Lagos
+119,24,2024-04-17,strike,28.6,Strike at Port of Mombasa
+120,24,2025-10-02,equipment_breakdown,10.9,Equipment Breakdown at Port of Mombasa
+121,24,2025-12-13,equipment_breakdown,17.0,Equipment Breakdown at Port of Mombasa
+122,24,2025-08-01,equipment_breakdown,12.0,Equipment Breakdown at Port of Mombasa
+123,24,2025-07-15,storm,55.3,Storm at Port of Mombasa
+124,24,2024-08-11,strike,66.2,Strike at Port of Mombasa
+125,25,2024-03-10,equipment_breakdown,21.7,Equipment Breakdown at Port of Dar es Salaam
+126,25,2025-01-08,equipment_breakdown,12.3,Equipment Breakdown at Port of Dar es Salaam
+127,25,2025-09-09,storm,37.9,Storm at Port of Dar es Salaam
+128,25,2025-02-07,government_inspection,29.2,Government Inspection at Port of Dar es Salaam
+129,25,2024-09-22,storm,70.8,Storm at Port of Dar es Salaam
+130,25,2025-10-20,cyber_incident,18.5,Cyber Incident at Port of Dar es Salaam
+131,25,2024-03-02,government_inspection,11.0,Government Inspection at Port of Dar es Salaam
+132,25,2025-03-10,strike,30.9,Strike at Port of Dar es Salaam
+133,25,2025-09-17,strike,88.3,Strike at Port of Dar es Salaam
+134,25,2024-04-11,strike,69.1,Strike at Port of Dar es Salaam
+135,26,2024-08-27,cyber_incident,15.9,Cyber Incident at Port of Beirut
+136,26,2024-11-04,cyber_incident,41.1,Cyber Incident at Port of Beirut
+137,26,2024-02-06,cyber_incident,33.3,Cyber Incident at Port of Beirut
+138,26,2024-08-03,government_inspection,10.2,Government Inspection at Port of Beirut
+139,26,2025-01-15,equipment_breakdown,4.1,Equipment Breakdown at Port of Beirut
+140,26,2025-04-20,government_inspection,10.7,Government Inspection at Port of Beirut
+141,26,2025-04-17,storm,64.6,Storm at Port of Beirut
+142,26,2024-09-16,storm,58.5,Storm at Port of Beirut
+143,26,2024-12-20,government_inspection,22.7,Government Inspection at Port of Beirut
+144,26,2024-05-21,equipment_breakdown,22.2,Equipment Breakdown at Port of Beirut
+145,26,2025-02-21,cyber_incident,26.4,Cyber Incident at Port of Beirut
+146,26,2024-01-12,equipment_breakdown,10.5,Equipment Breakdown at Port of Beirut
+147,26,2024-03-19,government_inspection,23.5,Government Inspection at Port of Beirut
+148,26,2025-09-27,equipment_breakdown,6.4,Equipment Breakdown at Port of Beirut
+149,27,2024-06-13,storm,22.6,Storm at Port of Alexandria
+150,27,2024-04-22,cyber_incident,44.8,Cyber Incident at Port of Alexandria
+151,27,2025-06-05,equipment_breakdown,16.6,Equipment Breakdown at Port of Alexandria
+152,27,2024-12-30,strike,26.1,Strike at Port of Alexandria
+153,27,2024-07-30,equipment_breakdown,20.6,Equipment Breakdown at Port of Alexandria
+154,27,2025-09-24,cyber_incident,39.2,Cyber Incident at Port of Alexandria
+155,27,2024-05-06,cyber_incident,12.2,Cyber Incident at Port of Alexandria
+156,28,2025-07-20,government_inspection,8.2,Government Inspection at Port of Callao
+157,28,2024-03-24,strike,44.3,Strike at Port of Callao
+158,28,2025-01-23,storm,20.9,Storm at Port of Callao
+159,28,2025-09-21,cyber_incident,20.2,Cyber Incident at Port of Callao
+160,28,2024-11-20,cyber_incident,9.9,Cyber Incident at Port of Callao
+161,28,2024-08-09,strike,48.4,Strike at Port of Callao
+162,28,2024-12-29,storm,63.7,Storm at Port of Callao
+163,28,2025-08-21,storm,57.7,Storm at Port of Callao
+164,28,2024-01-14,government_inspection,25.1,Government Inspection at Port of Callao
+165,28,2025-11-09,storm,65.6,Storm at Port of Callao
+166,28,2024-01-07,equipment_breakdown,20.6,Equipment Breakdown at Port of Callao
+167,28,2025-01-24,storm,23.3,Storm at Port of Callao
+168,28,2024-10-01,cyber_incident,9.6,Cyber Incident at Port of Callao
+169,29,2024-04-06,equipment_breakdown,22.5,Equipment Breakdown at Port of Buenos Aires
+170,29,2025-03-25,cyber_incident,19.2,Cyber Incident at Port of Buenos Aires
+171,29,2025-03-24,strike,71.4,Strike at Port of Buenos Aires
+172,29,2024-02-20,government_inspection,16.9,Government Inspection at Port of Buenos Aires
+173,29,2024-08-29,storm,51.6,Storm at Port of Buenos Aires
+174,29,2025-02-05,government_inspection,32.4,Government Inspection at Port of Buenos Aires
+175,29,2024-05-26,cyber_incident,28.1,Cyber Incident at Port of Buenos Aires
+176,30,2024-05-17,strike,44.3,Strike at Port of Gdansk
+177,30,2024-02-29,cyber_incident,18.8,Cyber Incident at Port of Gdansk
+178,30,2025-06-03,government_inspection,6.2,Government Inspection at Port of Gdansk
+179,30,2025-11-11,strike,52.9,Strike at Port of Gdansk
+180,30,2024-09-30,strike,56.5,Strike at Port of Gdansk
+181,30,2025-04-18,cyber_incident,29.5,Cyber Incident at Port of Gdansk
+182,30,2025-07-25,storm,61.2,Storm at Port of Gdansk

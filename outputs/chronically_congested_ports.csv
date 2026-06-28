@@ -1,0 +1,10 @@
+port_name,region,infrastructure_tier,quarters_in_top25_worst,overall_avg_delay_hrs,best_quarter_delay_hrs,worst_quarter_delay_hrs
+"Port of Lagos",Africa,3,8,14.35,8.40,19.50
+"Port of Mombasa",Africa,3,7,12.29,9.41,16.06
+"Port of Chittagong",Asia-Pacific,3,7,12.11,8.44,16.49
+"Port of Karachi",Asia-Pacific,3,8,12.00,9.23,16.73
+"Port of Dar es Salaam",Africa,3,8,11.47,10.04,13.49
+"Port of Beirut","Middle East",3,6,11.13,8.82,13.66
+"Port of Alexandria","Middle East",3,5,10.20,8.40,11.67
+"Port of Callao",Americas,3,6,9.13,6.80,13.56
+"Port of Buenos Aires",Americas,3,5,8.65,6.79,9.88

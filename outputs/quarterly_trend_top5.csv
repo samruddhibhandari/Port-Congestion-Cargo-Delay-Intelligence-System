@@ -1,0 +1,36 @@
+port_name,region,quarter,avg_delay_hrs,prev_quarter_delay,qoq_change,trend
+"Port of Chittagong",Asia-Pacific,Q1-2025,12.76,9.92,2.84,Worsening
+"Port of Chittagong",Asia-Pacific,Q2-2024,11.78,12.76,-0.98,Improving
+"Port of Chittagong",Asia-Pacific,Q2-2025,8.44,11.78,-3.34,Improving
+"Port of Chittagong",Asia-Pacific,Q3-2024,16.49,8.44,8.05,Worsening
+"Port of Chittagong",Asia-Pacific,Q3-2025,13.08,16.49,-3.41,Improving
+"Port of Chittagong",Asia-Pacific,Q4-2024,12.29,13.08,-0.79,Improving
+"Port of Chittagong",Asia-Pacific,Q4-2025,5.50,12.29,-6.79,Improving
+"Port of Dar es Salaam",Africa,Q1-2025,11.54,13.49,-1.95,Improving
+"Port of Dar es Salaam",Africa,Q2-2024,11.30,11.54,-0.24,Improving
+"Port of Dar es Salaam",Africa,Q2-2025,10.32,11.30,-0.98,Improving
+"Port of Dar es Salaam",Africa,Q3-2024,10.04,10.32,-0.28,Improving
+"Port of Dar es Salaam",Africa,Q3-2025,10.98,10.04,0.94,Worsening
+"Port of Dar es Salaam",Africa,Q4-2024,12.06,10.98,1.08,Worsening
+"Port of Dar es Salaam",Africa,Q4-2025,12.00,12.06,-0.06,Improving
+"Port of Karachi",Asia-Pacific,Q1-2025,10.12,10.40,-0.28,Improving
+"Port of Karachi",Asia-Pacific,Q2-2024,12.40,10.12,2.28,Worsening
+"Port of Karachi",Asia-Pacific,Q2-2025,10.45,12.40,-1.95,Improving
+"Port of Karachi",Asia-Pacific,Q3-2024,14.92,10.45,4.47,Worsening
+"Port of Karachi",Asia-Pacific,Q3-2025,16.73,14.92,1.81,Worsening
+"Port of Karachi",Asia-Pacific,Q4-2024,9.23,16.73,-7.50,Improving
+"Port of Karachi",Asia-Pacific,Q4-2025,11.78,9.23,2.55,Worsening
+"Port of Lagos",Africa,Q1-2025,8.40,12.75,-4.35,Improving
+"Port of Lagos",Africa,Q2-2024,12.63,8.40,4.23,Worsening
+"Port of Lagos",Africa,Q2-2025,16.00,12.63,3.37,Worsening
+"Port of Lagos",Africa,Q3-2024,13.98,16.00,-2.02,Improving
+"Port of Lagos",Africa,Q3-2025,16.84,13.98,2.86,Worsening
+"Port of Lagos",Africa,Q4-2024,14.69,16.84,-2.15,Improving
+"Port of Lagos",Africa,Q4-2025,19.50,14.69,4.81,Worsening
+"Port of Mombasa",Africa,Q1-2025,14.10,6.58,7.52,Worsening
+"Port of Mombasa",Africa,Q2-2024,16.06,14.10,1.96,Worsening
+"Port of Mombasa",Africa,Q2-2025,10.03,16.06,-6.03,Improving
+"Port of Mombasa",Africa,Q3-2024,9.41,10.03,-0.62,Improving
+"Port of Mombasa",Africa,Q3-2025,12.45,9.41,3.04,Worsening
+"Port of Mombasa",Africa,Q4-2024,12.15,12.45,-0.30,Improving
+"Port of Mombasa",Africa,Q4-2025,11.84,12.15,-0.31,Improving

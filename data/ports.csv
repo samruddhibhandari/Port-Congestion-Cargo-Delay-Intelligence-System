@@ -1,0 +1,31 @@
+port_id,port_name,country,region,infrastructure_tier,capacity_TEU,base_delay_hours
+1,Port of Singapore,Singapore,Asia-Pacific,1,16824,2.1
+2,Port of Shanghai,China,Asia-Pacific,1,19012,3.4
+3,Port of Rotterdam,Netherlands,Europe,1,16679,2.5
+4,Port of Antwerp,Belgium,Europe,1,24674,2.8
+5,Port of Los Angeles,USA,Americas,1,15488,3.9
+6,Port of Hamburg,Germany,Europe,1,18811,2.6
+7,Port of Dubai (Jebel Ali),UAE,Middle East,1,24195,3.1
+8,Port of Busan,South Korea,Asia-Pacific,1,21873,2.3
+9,Port of Hong Kong,China,Asia-Pacific,1,24654,2.9
+10,Port of New York,USA,Americas,1,17615,4.1
+11,Port of Mumbai,India,Asia-Pacific,2,7547,6.2
+12,Port of Colombo,Sri Lanka,Asia-Pacific,2,6674,5.4
+13,Port of Klang,Malaysia,Asia-Pacific,2,6584,4.8
+14,Port of Tanjung Pelepas,Malaysia,Asia-Pacific,2,14891,4.2
+15,Port of Felixstowe,UK,Europe,2,12527,3.7
+16,Port of Barcelona,Spain,Europe,2,11201,4.3
+17,Port of Valencia,Spain,Europe,2,9803,3.9
+18,Port of Houston,USA,Americas,2,8150,5.1
+19,Port of Santos,Brazil,Americas,2,8733,7.3
+20,Port of Khalifa,UAE,Middle East,2,8814,4.6
+21,Port of Karachi,Pakistan,Asia-Pacific,3,4214,11.2
+22,Port of Chittagong,Bangladesh,Asia-Pacific,3,3532,13.5
+23,Port of Lagos,Nigeria,Africa,3,2687,14.8
+24,Port of Mombasa,Kenya,Africa,3,1901,12.1
+25,Port of Dar es Salaam,Tanzania,Africa,3,1838,13.9
+26,Port of Beirut,Lebanon,Middle East,3,2711,10.4
+27,Port of Alexandria,Egypt,Middle East,3,3156,9.8
+28,Port of Callao,Peru,Americas,3,762,8.7
+29,Port of Buenos Aires,Argentina,Americas,3,2693,9.2
+30,Port of Gdansk,Poland,Europe,3,3077,6.1

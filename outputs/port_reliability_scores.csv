@@ -1,0 +1,31 @@
+port_name,country,region,infrastructure_tier,total_arrivals,on_time_arrivals,delayed_arrivals,reliability_score_pct,avg_delay_hours
+"Port of Dubai (Jebel Ali)",UAE,"Middle East",1,164,46,118,28.05,2.95
+"Port of Dar es Salaam",Tanzania,Africa,3,156,38,118,24.36,11.51
+"Port of Gdansk",Poland,Europe,3,177,41,136,23.16,5.66
+"Port of Beirut",Lebanon,"Middle East",3,160,36,124,22.50,9.45
+"Port of New York",USA,Americas,1,157,34,123,21.66,4.13
+"Port of Valencia",Spain,Europe,2,178,37,141,20.79,3.67
+"Port of Antwerp",Belgium,Europe,1,174,36,138,20.69,3.05
+"Port of Klang",Malaysia,Asia-Pacific,2,191,39,152,20.42,4.62
+"Port of Chittagong",Bangladesh,Asia-Pacific,3,142,29,113,20.42,11.87
+"Port of Busan","South Korea",Asia-Pacific,1,160,32,128,20.00,2.94
+"Port of Tanjung Pelepas",Malaysia,Asia-Pacific,2,150,30,120,20.00,4.56
+"Port of Santos",Brazil,Americas,2,162,32,130,19.75,6.66
+"Port of Hong Kong",China,Asia-Pacific,1,163,32,131,19.63,3.71
+"Port of Hamburg",Germany,Europe,1,175,34,141,19.43,2.83
+"Port of Felixstowe",UK,Europe,2,161,31,130,19.25,3.75
+"Port of Buenos Aires",Argentina,Americas,3,183,35,148,19.13,7.84
+"Port of Alexandria",Egypt,"Middle East",3,185,35,150,18.92,9.48
+"Port of Rotterdam",Netherlands,Europe,1,148,27,121,18.24,2.49
+"Port of Lagos",Nigeria,Africa,3,161,29,132,18.01,13.95
+"Port of Barcelona",Spain,Europe,2,145,26,119,17.93,4.79
+"Port of Houston",USA,Americas,2,184,33,151,17.93,5.77
+"Port of Callao",Peru,Americas,3,168,30,138,17.86,8.37
+"Port of Karachi",Pakistan,Asia-Pacific,3,182,32,150,17.58,11.82
+"Port of Colombo","Sri Lanka",Asia-Pacific,2,167,29,138,17.37,5.58
+"Port of Khalifa",UAE,"Middle East",2,167,29,138,17.37,4.77
+"Port of Singapore",Singapore,Asia-Pacific,1,193,33,160,17.10,2.52
+"Port of Los Angeles",USA,Americas,1,170,29,141,17.06,4.30
+"Port of Mombasa",Kenya,Africa,3,177,29,148,16.38,11.78
+"Port of Mumbai",India,Asia-Pacific,2,184,28,156,15.22,6.97
+"Port of Shanghai",China,Asia-Pacific,1,178,26,152,14.61,3.75

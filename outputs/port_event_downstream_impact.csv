@@ -1,0 +1,16 @@
+impact_rank,port_name,region,event_type,event_date,event_impact_hrs,affected_voyages,total_voyage_delay_hrs,avg_voyage_delay_hrs,delay_multiplier
+1,"Port of Mombasa",Africa,strike,2024-04-17,28.60,4,153.80,38.45,5.38
+2,"Port of Karachi",Asia-Pacific,equipment_breakdown,2024-11-03,6.40,6,110.90,18.48,17.33
+3,"Port of Dar es Salaam",Africa,government_inspection,2024-03-02,11.00,6,92.70,15.45,8.43
+4,"Port of Alexandria","Middle East",equipment_breakdown,2024-07-30,20.60,3,87.60,29.20,4.25
+5,"Port of Dar es Salaam",Africa,equipment_breakdown,2025-01-08,12.30,4,84.10,21.03,6.84
+6,"Port of Chittagong",Asia-Pacific,cyber_incident,2024-05-12,42.30,5,77.50,15.50,1.83
+7,"Port of Alexandria","Middle East",strike,2024-12-30,26.10,4,67.10,16.78,2.57
+8,"Port of Chittagong",Asia-Pacific,government_inspection,2025-01-16,35.60,6,60.50,10.08,1.70
+9,"Port of Callao",Americas,cyber_incident,2024-11-20,9.90,7,57.40,8.20,5.80
+10,"Port of Alexandria","Middle East",cyber_incident,2024-04-22,44.80,4,57.20,14.30,1.28
+11,"Port of Callao",Americas,cyber_incident,2024-10-01,9.60,5,54.80,10.96,5.71
+12,"Port of Colombo",Asia-Pacific,equipment_breakdown,2025-05-21,8.40,7,54.10,7.73,6.44
+13,"Port of Callao",Americas,storm,2025-08-21,57.70,3,53.50,17.83,0.93
+14,"Port of Barcelona",Europe,equipment_breakdown,2025-05-20,6.10,7,53.00,7.57,8.69
+15,"Port of Beirut","Middle East",cyber_incident,2024-08-27,15.90,3,52.50,17.50,3.30

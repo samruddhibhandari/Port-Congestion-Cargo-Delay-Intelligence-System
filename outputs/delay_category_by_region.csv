@@ -1,0 +1,26 @@
+region,delay_category,total_occurrences,avg_delay_hours,total_delay_hours,pct_within_region
+Africa,port_capacity,245,7.93,1944.00,35.00
+Africa,customs,191,10.18,1944.80,27.29
+Africa,weather,127,12.04,1528.50,18.14
+Africa,equipment_failure,83,6.25,519.10,11.86
+Africa,documentation,54,3.50,188.80,7.71
+Americas,port_capacity,534,3.57,1903.90,36.20
+Americas,customs,397,5.37,2133.80,26.92
+Americas,weather,259,5.98,1549.80,17.56
+Americas,equipment_failure,153,3.21,491.20,10.37
+Americas,documentation,132,2.13,280.80,8.95
+Asia-Pacific,port_capacity,837,3.13,2618.70,33.27
+Asia-Pacific,weather,620,5.15,3195.30,24.64
+Asia-Pacific,customs,594,4.80,2851.10,23.61
+Asia-Pacific,equipment_failure,255,3.12,794.90,10.14
+Asia-Pacific,documentation,210,1.85,389.20,8.35
+Europe,port_capacity,553,2.33,1286.60,34.98
+Europe,customs,431,3.45,1486.50,27.26
+Europe,weather,293,3.59,1051.10,18.53
+Europe,equipment_failure,178,2.12,377.30,11.26
+Europe,documentation,126,1.15,145.40,7.97
+"Middle East",port_capacity,347,4.29,1489.00,36.56
+"Middle East",customs,279,5.61,1564.20,29.40
+"Middle East",weather,152,6.74,1025.20,16.02
+"Middle East",equipment_failure,100,3.28,327.60,10.54
+"Middle East",documentation,71,2.00,141.80,7.48

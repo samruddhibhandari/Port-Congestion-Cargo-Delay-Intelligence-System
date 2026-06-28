@@ -1,0 +1,201 @@
+vessel_id,vessel_name,vessel_type,capacity_TEU,flag_country,build_year
+1,SS Pearson 34,Bulk Carrier,133712,Liberia,2007
+2,NYK Ali 52,Ro-Ro,4509,Cyprus,2007
+3,MS Simmons 20,Bulk Carrier,159372,Liberia,2021
+4,ONE Fisher 33,General Cargo,11763,China,2000
+5,MS Stewart 38,Container Ship,22595,Singapore,2005
+6,ONE Cooke 14,General Cargo,14483,Malta,2020
+7,ONE Ibarra 68,Ro-Ro,2323,Panama,2019
+8,CMA Pope 31,Tanker,79325,Panama,2007
+9,MS Haynes 98,Ro-Ro,7684,China,2004
+10,NYK Ramirez 55,Bulk Carrier,174127,Bahamas,2017
+11,COSCO Moreno 67,Bulk Carrier,134593,Greece,2003
+12,ONE Hoffman 30,Bulk Carrier,46784,Norway,2007
+13,MSC Mosley 10,Container Ship,7326,China,2007
+14,NYK Ortega 74,Tanker,191356,Greece,2007
+15,EVER Zavala 46,General Cargo,3588,Singapore,2013
+16,MSC Klein 14,General Cargo,8596,Bahamas,2006
+17,CMA Gibbs 60,Bulk Carrier,147601,Bahamas,2002
+18,MV Miller 12,General Cargo,12684,Bahamas,2005
+19,SS Atkinson 49,General Cargo,8570,Panama,2012
+20,ONE Thomas 85,Tanker,160888,Greece,2004
+21,ONE Wolfe 8,Bulk Carrier,87068,Cyprus,2001
+22,MV Fisher 66,Container Ship,20623,Marshall Islands,2005
+23,MT Clark 75,Container Ship,7226,Norway,2001
+24,ONE Gonzalez 41,Ro-Ro,5630,Malta,2006
+25,CMA Allen 59,Tanker,153752,Cyprus,2002
+26,MT Gonzalez 65,Container Ship,20017,Malta,2004
+27,COSCO Meyer 70,Tanker,146869,Malta,2019
+28,SS Ross 34,Ro-Ro,1848,Marshall Islands,2003
+29,MSC Meza 27,Ro-Ro,2725,Malta,2016
+30,CMA Calhoun 6,General Cargo,12392,Panama,2010
+31,EVER Bowen 72,Bulk Carrier,72357,Panama,2003
+32,ONE Cain 19,Container Ship,9884,Singapore,2004
+33,MT Adkins 88,Container Ship,15101,Bahamas,2021
+34,SS Gutierrez 31,Container Ship,16589,Liberia,2005
+35,EVER Nicholson 86,General Cargo,7442,Bahamas,2008
+36,MT Boyd 26,Bulk Carrier,130281,Greece,2011
+37,EVER Lara 43,Tanker,56203,Malta,2002
+38,ONE Turner 43,Tanker,154773,Panama,2003
+39,EVER Golden 45,Tanker,60028,Cyprus,2013
+40,CMA Campbell 6,Ro-Ro,2557,Singapore,2000
+41,MSC Hughes 80,Ro-Ro,1573,Cyprus,2021
+42,MSC Perez 52,Container Ship,14840,Malta,2017
+43,SS Willis 79,Bulk Carrier,140217,Norway,2009
+44,EVER Kramer 75,General Cargo,6700,Norway,2020
+45,ONE Tyler 61,Tanker,165909,Liberia,2021
+46,MSC Wagner 12,Container Ship,14299,Bahamas,2021
+47,MT Green 61,Tanker,88627,Norway,2002
+48,COSCO Griffith 52,General Cargo,13409,Bahamas,2004
+49,ONE Jackson 60,Container Ship,8492,Panama,2017
+50,ONE Thomas 72,Bulk Carrier,149658,Norway,2010
+51,SS Ramos 96,General Cargo,10976,Greece,2014
+52,COSCO Hernandez 81,Tanker,250753,Bahamas,2008
+53,MSC Sanchez 70,General Cargo,6451,Marshall Islands,2004
+54,MT Bell 9,Bulk Carrier,130410,Singapore,2013
+55,EVER Coleman 50,Tanker,158992,Norway,2022
+56,CMA Jimenez 97,Container Ship,23864,Singapore,2013
+57,EVER Tran 63,Ro-Ro,3235,Panama,2012
+58,NYK Cantu 69,Tanker,270333,Panama,2012
+59,SS Perez 60,Ro-Ro,4511,Liberia,2001
+60,MSC Jackson 98,Tanker,105485,Singapore,2008
+61,ONE Doyle 7,General Cargo,2317,Cyprus,2007
+62,MV Sanders 80,Container Ship,6319,Liberia,2007
+63,CMA Baker 99,Bulk Carrier,59986,Cyprus,2005
+64,MV Aguilar 40,Ro-Ro,5740,Norway,2021
+65,MT Park 14,General Cargo,11700,Malta,2021
+66,ONE Jordan 55,Ro-Ro,3844,Cyprus,2002
+67,COSCO Mcneil 14,Ro-Ro,7736,Singapore,2011
+68,CMA Simon 79,General Cargo,14022,China,2015
+69,MS Jackson 36,General Cargo,6022,Greece,2007
+70,MSC Doyle 24,General Cargo,2470,Greece,2006
+71,CMA Hansen 72,Tanker,123310,Panama,2016
+72,ONE Morales 98,Bulk Carrier,93270,Bahamas,2022
+73,CMA Thompson 29,General Cargo,2282,Singapore,2022
+74,MSC Oliver 55,Bulk Carrier,126736,China,2010
+75,MS Green 93,Tanker,130379,Bahamas,2010
+76,COSCO Fox 36,Container Ship,22559,Norway,2016
+77,MT Coffey 47,Ro-Ro,3426,Liberia,2009
+78,ONE Navarro 38,Container Ship,22502,Liberia,2020
+79,COSCO Henderson 57,General Cargo,6658,Cyprus,2005
+80,COSCO Daniels 10,Container Ship,13273,Norway,2020
+81,MS Meza 32,Container Ship,9971,Marshall Islands,2017
+82,CMA Melton 76,General Cargo,9381,Singapore,2009
+83,MT Lawrence 34,Ro-Ro,2702,Marshall Islands,2005
+84,EVER Clark 58,Bulk Carrier,174701,Norway,2015
+85,COSCO Thomas 10,Tanker,125524,Bahamas,2008
+86,SS Hicks 35,Ro-Ro,2841,Liberia,2002
+87,NYK Torres 37,Container Ship,10436,Greece,2003
+88,ONE Chase 64,General Cargo,6460,Greece,2002
+89,CMA Stone 4,Ro-Ro,5945,Marshall Islands,2007
+90,SS Gardner 61,Ro-Ro,7251,China,2020
+91,COSCO Weber 12,General Cargo,9141,Greece,2011
+92,MSC Lopez 53,General Cargo,3713,Greece,2009
+93,CMA Burch 42,General Cargo,3442,Marshall Islands,2012
+94,MT Wallace 67,Ro-Ro,1444,Cyprus,2019
+95,SS Williams 37,General Cargo,6375,Greece,2022
+96,MT Alexander 91,General Cargo,11975,Liberia,2009
+97,MS Suarez 60,Ro-Ro,2840,Marshall Islands,2020
+98,EVER Goodwin 62,Bulk Carrier,106509,Greece,2007
+99,ONE Berry 96,General Cargo,5122,Liberia,2002
+100,CMA Stevens 1,Tanker,294907,Malta,2009
+101,MSC Bell 43,Ro-Ro,4967,China,2017
+102,MT Lee 74,General Cargo,5090,Singapore,2007
+103,EVER Rose 50,General Cargo,9749,Liberia,2015
+104,COSCO Marsh 13,Container Ship,9136,China,2014
+105,MS Mckenzie 61,Container Ship,9723,Malta,2010
+106,ONE Flores 49,Ro-Ro,7982,Cyprus,2020
+107,CMA Rose 30,General Cargo,3121,Marshall Islands,2013
+108,MV Willis 6,Container Ship,8293,Cyprus,2001
+109,ONE Thompson 53,Tanker,162901,Norway,2021
+110,NYK Martin 88,Bulk Carrier,75893,Bahamas,2015
+111,COSCO Liu 33,Ro-Ro,3080,Panama,2014
+112,NYK Matthews 39,Tanker,69362,Singapore,2022
+113,COSCO Campbell 14,Tanker,102223,Bahamas,2012
+114,EVER Mcmahon 36,Ro-Ro,1179,Panama,2018
+115,MSC Mejia 29,Container Ship,21276,Bahamas,2019
+116,MV Miles 40,Tanker,286821,Greece,2001
+117,EVER Brown 23,Ro-Ro,3676,Bahamas,2004
+118,SS Bryant 33,Ro-Ro,7803,Greece,2009
+119,MT Terry 87,Tanker,69739,Singapore,2017
+120,MS Maddox 59,Tanker,53648,Cyprus,2021
+121,COSCO Jenkins 4,Tanker,78402,Norway,2017
+122,CMA Williams 84,Tanker,216567,Singapore,2003
+123,MS Jackson 31,Bulk Carrier,39754,China,2004
+124,ONE Washington 54,General Cargo,14175,Norway,2004
+125,MV Solomon 89,General Cargo,8686,Cyprus,2006
+126,MSC Walker 70,General Cargo,7942,Cyprus,2001
+127,MT Estrada 83,General Cargo,9450,Norway,2000
+128,MT Reid 9,Container Ship,15928,China,2006
+129,NYK Becker 1,Ro-Ro,2208,Malta,2004
+130,MV Perez 17,Bulk Carrier,95707,Panama,2011
+131,SS Forbes 95,Bulk Carrier,34136,Singapore,2016
+132,ONE Dennis 76,Container Ship,7082,Marshall Islands,2014
+133,ONE Sanders 39,Ro-Ro,6397,Greece,2020
+134,MS Huffman 63,Container Ship,6993,Greece,2002
+135,NYK Harvey 82,Container Ship,15554,Norway,2017
+136,NYK Nelson 56,Tanker,127305,Marshall Islands,2022
+137,EVER Snyder 44,Container Ship,23066,Greece,2012
+138,CMA Hughes 48,General Cargo,7120,Liberia,2021
+139,EVER Jenkins 13,General Cargo,3398,Cyprus,2004
+140,MS Parker 53,Ro-Ro,6488,Cyprus,2021
+141,MS Vaughn 74,General Cargo,7119,China,2006
+142,ONE David 48,Bulk Carrier,88784,Marshall Islands,2008
+143,NYK Walker 79,Ro-Ro,7286,China,2000
+144,CMA Wiley 44,Ro-Ro,6756,Cyprus,2000
+145,SS Fuller 95,Bulk Carrier,178457,Panama,2002
+146,SS Weeks 48,Ro-Ro,3792,Malta,2010
+147,NYK Kelly 7,Ro-Ro,7180,Marshall Islands,2008
+148,CMA Long 28,General Cargo,9242,China,2003
+149,NYK Levy 63,Tanker,124251,China,2021
+150,MV Mendoza 27,Tanker,153615,Malta,2006
+151,COSCO Kennedy 96,Bulk Carrier,105876,Singapore,2005
+152,ONE Sampson 86,Bulk Carrier,169613,Cyprus,2002
+153,MSC Shah 74,General Cargo,9532,Singapore,2018
+154,MSC Edwards 22,General Cargo,8636,Norway,2014
+155,EVER Paul 76,Tanker,271376,Singapore,2016
+156,MSC Clark 22,Container Ship,17968,Marshall Islands,2016
+157,MSC Boyer 94,Container Ship,22386,Liberia,2007
+158,SS Lopez 98,Container Ship,9798,Marshall Islands,2005
+159,NYK Johnston 83,General Cargo,11494,Norway,2010
+160,CMA Zimmerman 36,Tanker,67900,Norway,2001
+161,MV Durham 8,Tanker,131371,Cyprus,2009
+162,ONE Rocha 95,Container Ship,7958,Panama,2014
+163,SS King 8,Ro-Ro,5107,Greece,2003
+164,MT Davis 91,Tanker,219378,Greece,2014
+165,EVER Hays 53,Ro-Ro,3317,Cyprus,2021
+166,ONE Williams 87,Ro-Ro,1774,Singapore,2009
+167,SS Andrews 45,Tanker,71365,Malta,2020
+168,MSC Garrett 17,General Cargo,11157,China,2002
+169,SS Barrera 28,General Cargo,7940,Cyprus,2015
+170,MS Smith 65,Bulk Carrier,66061,China,2016
+171,SS Hebert 24,Container Ship,16035,Norway,2005
+172,MT Smith 57,General Cargo,13081,Norway,2009
+173,COSCO Wiggins 25,General Cargo,7070,Cyprus,2021
+174,EVER Bailey 65,Ro-Ro,7374,China,2013
+175,COSCO Fry 48,Bulk Carrier,66280,China,2003
+176,CMA Rhodes 58,Ro-Ro,2313,China,2004
+177,MV Sparks 54,General Cargo,9391,Panama,2012
+178,MT Martin 4,Ro-Ro,4071,Cyprus,2003
+179,COSCO Evans 90,Tanker,60040,Liberia,2022
+180,CMA Craig 28,General Cargo,3298,Liberia,2017
+181,MT Gates 39,Ro-Ro,3360,Marshall Islands,2001
+182,COSCO Newman 77,Bulk Carrier,149829,China,2000
+183,EVER Parker 1,Ro-Ro,3386,Norway,2011
+184,MS Shields 68,Bulk Carrier,139200,Cyprus,2002
+185,MV Vega 50,Ro-Ro,5539,Greece,2001
+186,MS Ruiz 45,General Cargo,2266,Bahamas,2021
+187,MSC Green 83,Container Ship,15895,Liberia,2021
+188,COSCO Perkins 5,General Cargo,4209,Malta,2006
+189,EVER Fowler 70,Container Ship,11536,Greece,2008
+190,MSC Kidd 35,Container Ship,11262,Marshall Islands,2011
+191,SS Johnson 64,General Cargo,8334,Greece,2011
+192,EVER Simpson 78,Ro-Ro,1646,Liberia,2017
+193,CMA Fuller 40,Tanker,70989,Greece,2019
+194,MSC Johnson 79,General Cargo,9325,Singapore,2008
+195,SS Dalton 4,Container Ship,7458,Liberia,2019
+196,MSC Elliott 47,General Cargo,5866,Singapore,2018
+197,COSCO Kelly 98,Container Ship,10027,Marshall Islands,2018
+198,CMA Meyer 32,Bulk Carrier,126193,Marshall Islands,2000
+199,CMA Carter 34,Bulk Carrier,165723,Greece,2006
+200,MS Peters 58,Ro-Ro,2111,Liberia,2022
